@@ -1,0 +1,6 @@
+{
+  "name": "FarmChain",
+  "description": "AI-powered and blockchain-backed platform for transparent government agricultural benefits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
